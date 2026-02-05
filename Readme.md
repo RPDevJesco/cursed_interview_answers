@@ -1,0 +1,1 @@
+You asked for bitwise. You didn't specify which bitwise.
